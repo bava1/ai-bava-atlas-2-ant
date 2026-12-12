@@ -1,0 +1,21 @@
+{
+  "name": "backend",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "predev": "playwright install chromium --only-shell",
+    "dev": "tsx watch src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/jobsCz.test.ts"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "playwright": "^1.53.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.8.7",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.3"
+  }
+}
